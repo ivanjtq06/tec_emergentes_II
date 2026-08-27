@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JHONAVI GYM · Contactos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo"><i class="fas fa-dumbbell"></i><a href="index.html">JHONAVI <span>GYM</span></a></div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="entrenamientos.html">Entrenamientos</a>
+        <a href="entrenadores.html">Entrenadores</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="membresias.html">Membresías</a>
+        <a href="contactos.html" class="btn-nav active">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container" style="padding: 40px 0;">
+      <div class="section-header">
+        <div class="tag">Contactos</div>
+        <h2>Ubicaciones y <span>contacto</span></h2>
+        <p>Escríbenos y te responderemos en menos de 24 horas.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" placeholder="tú@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" rows="5" placeholder="¿Qué necesitas?" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Enviar mensaje</button>
+          </form>
+        </div>
+        <div>
+          <div class="contact-info-item">
+            <i class="fas fa-map-pin"></i>
+            <div>
+              <h4>Dirección</h4>
+              <p>Calle Fuerza 123, Ciudad Deportiva</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Teléfono</h4>
+              <p>+56 9 1234 5678</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Horario de atención</h4>
+              <p>Lun a Vie: 6:00 - 23:00</p>
+              <p>Sáb: 7:00 - 21:00 | Dom: 8:00 - 20:00</p>
+            </div>
+          </div>
+          <div style="background:#f8f9fa; border-radius:24px; padding:20px; border:2px dashed #e0e0eb; text-align:center; color:#6a6a8a; margin-top:20px;">
+            <i class="fas fa-map" style="font-size:32px; color:#facc15;"></i>
+            <p style="margin-top:8px; font-weight:600;">📍 Mapa interactivo</p>
+            <p style="font-size:14px;">Próximamente disponible</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <p> 2026 JHONAVI GYM · <i class="fas fa-heart" style="color:#facc15;"></i></p>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

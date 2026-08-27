@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JHONAVI GYM</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo">
+        <i class="fas fa-dumbbell"></i>
+        <a href="index.html">JHONAVI <span>GYM</span></a>
+      </div>
+      <nav>
+        <a href="index.html" class="active">Inicio</a>
+        <a href="entrenamientos.html">Entrenamientos</a>
+        <a href="entrenadores.html">Entrenadores</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="membresias.html">Membresías</a>
+        <a href="contactos.html" class="btn-nav">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== INICIO (con imagen de fondo a pantalla completa) ===== -->
+    <section class="hero" id="inicio">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="hero-text">
+          <div class="hero-tag">JHONAVI GYM · Fitness</div>
+          <h1>
+            BIENVENIDO<br />
+            AL MEJOR<br />
+            <span class="highlight">#GYM!</span>
+          </h1>
+          <p>Entrena con los mejores profesionales y alcanza tu mejor versión.</p>
+          <div class="hero-buttons">
+            <button class="btn-primary" id="ctaButton"><i class="fas fa-play"></i> Comienza ahora</button>
+            <a href="membresias.html" class="btn-secondary">Ver planes</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <h3 id="counterDisplay">256</h3>
+              <p>Socios activos</p>
+            </div>
+            <div class="stat">
+              <h3>12</h3>
+              <p>Entrenadores</p>
+            </div>
+            <div class="stat">
+              <h3>6</h3>
+              <p>Disciplinas</p>
+            </div>
+          </div>
+          <!-- Controles del contador -->
+          <div style="display:flex; gap:10px; margin-top:10px;">
+            <button id="decrementBtn" style="background:#facc15; border:none; border-radius:30px; padding:8px 18px; color:#1a1a2e; font-weight:700; cursor:pointer;">−</button>
+            <button id="incrementBtn" style="background:#facc15; border:none; border-radius:30px; padding:8px 18px; color:#1a1a2e; font-weight:700; cursor:pointer;">+</button>
+            <button id="resetBtn" style="background:rgba(255,255,255,0.2); border:1px solid rgba(255,255,255,0.3); border-radius:30px; padding:8px 18px; color:#fff; font-weight:700; cursor:pointer;">⟳ Reiniciar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <p>© 2026 JHONAVI GYM · Transformación total · <i class="fas fa-heart" style="color:#facc15;"></i></p>
+      <p style="font-size:12px; color:#a0a0b8;">Proyecto para clase — 24 de agosto de 2026</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

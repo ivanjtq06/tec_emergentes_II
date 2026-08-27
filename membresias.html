@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JHONAVI GYM · Membresías</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div class="logo"><i class="fas fa-dumbbell"></i><a href="index.html">JHONAVI <span>GYM</span></a></div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="entrenamientos.html">Entrenamientos</a>
+        <a href="entrenadores.html">Entrenadores</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="membresias.html" class="active">Membresías</a>
+        <a href="contactos.html" class="btn-nav">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container" style="padding: 40px 0;">
+      <div class="section-header">
+        <div class="tag">Membresías</div>
+        <h2>Elige tu <span>membresía</span></h2>
+        <p>Planes diseñados para cada necesidad y presupuesto.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card-plan">
+          <h3>Básico</h3>
+          <div class="price">$29.900 <small>/mes</small></div>
+          <ul>
+            <li><i class="fas fa-check"></i> Acceso a máquinas y pesas</li>
+            <li><i class="fas fa-check"></i> Horario libre</li>
+            <li><i class="fas fa-times" style="color:#ccc;"></i> Clases grupales</li>
+            <li><i class="fas fa-times" style="color:#ccc;"></i> Entrenador personal</li>
+          </ul>
+          <button class="btn-plan" data-plan="Básico">Elegir plan</button>
+        </div>
+        <div class="card-plan destacado">
+          <h3>Premium</h3>
+          <div class="price">$49.900 <small>/mes</small></div>
+          <ul>
+            <li><i class="fas fa-check"></i> Todo el plan Básico</li>
+            <li><i class="fas fa-check"></i> Clases grupales ilimitadas</li>
+            <li><i class="fas fa-check"></i> 1 entrenamiento personal/mes</li>
+            <li><i class="fas fa-times" style="color:#ccc;"></i> Sauna y baño turco</li>
+          </ul>
+          <button class="btn-plan activo" data-plan="Premium">Elegir plan</button>
+        </div>
+        <div class="card-plan">
+          <h3>VIP</h3>
+          <div class="price">$79.900 <small>/mes</small></div>
+          <ul>
+            <li><i class="fas fa-check"></i> Todo el plan Premium</li>
+            <li><i class="fas fa-check"></i> Entrenador personal 2x semana</li>
+            <li><i class="fas fa-check"></i> Acceso a sauna y baño turco</li>
+            <li><i class="fas fa-check"></i> Nutricionista 1 vez al mes</li>
+          </ul>
+          <button class="btn-plan" data-plan="VIP">Elegir plan</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+      <p>© 2026 JHONAVI GYM · <i class="fas fa-heart" style="color:#facc15;"></i></p>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
